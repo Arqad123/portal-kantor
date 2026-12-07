@@ -1,0 +1,12 @@
+{
+  "name": "portal-kantor",
+  "version": "1.0.0",
+  "description": "Portal informasi internal kantor yang terhubung ke Nextcloud",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0"
+  }
+}
